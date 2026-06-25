@@ -1,0 +1,26 @@
+{
+  "id": "N6",
+  "name": "Hussam Amro Jewelry",
+  "slug": "hussam-amro-jewelry",
+  "arabic_name": "مجوهرات حسام عمرو",
+  "phone": "+962795779495",
+  "whatsapp": "962795779495",
+  "category": "jewelry store",
+  "address": "Afif Shtiwi Complex, Swefieh, Amman",
+  "hours_hint": "til 10PM",
+  "scout_notes": "مجوهرات حسام عمرو; IG-only; 4.6★ (11); custom design",
+  "facebook_url": "",
+  "instagram_url": "https://instagram.com/hussamamrojewelry",
+  "maps_url": "https://www.google.com/maps/place/Hussam+Amro+Jewelry/@31.9572298,35.8683075,17z/data=!4m2!3m1!1s0x151ca10386e19071:0x86197b5b85ea029",
+  "lat": "31.9572298",
+  "lng": "35.8683075",
+  "map_embed": "https://maps.google.com/maps?q=31.9572298,35.8683075&z=17&hl=ar&output=embed",
+  "photos": [
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH5qTx0v4mm09b8-WDBPI8N67BThGsf2jTfr2bfpMjvdZUmFifUuhPgWfyueCoCZ2x2U8uTJJJ8wYpSEAQiqK6EQOvUFKIiWS9gMt42XsZo-UvmNvPE4Jg16541k9K7YlzG73cjiTIkHUs=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHwCp1dBcL9pbUhfX_MlwFvk37kgnmrFqYkQLglExwUwjzU3UXVrJLut8H46miY1_5ZigR4gG952mX5kzOms9Gwp6tcwCYtToQMwNF9o7klBzTRFPtK4CAMQVSCYtaMS6HBKoRA=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFLLwAEtmeiNbi-mkhL0es3fI68VmvXL4Vtf7ZyOX0U5MDWl4B5eZXjhN1Y-kkhagnaUYtTtD2h4iQt965UYv5mp3gDQXncsgM1jiniWDdKBRMr59cItSfUPjmlshqMZwW4cx8yqCxKH84A=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGKwWu7MAjUlWbWdM029qPSGvZ0yB8k21IGB02A8sGcqOl1mHXi_BXGs7UWuP-rebL8IyID0wsdeTwkBhO-c1gWk07KvWAHHvHTQ85RPr97fPB8ENY9rebFIjAf0p2qoAn-1gMX=w1280-h960-k-no"
+  ],
+  "repo": "demo-hussam-amro-jewelry",
+  "demo_url": "https://aro-software.github.io/demo-hussam-amro-jewelry/"
+}
